@@ -23,7 +23,7 @@
 2. انسخ نسختك على جهازك.
 3. ضعه في مجلد المهارات عند وكيلك:
    - Hermes: مجلد المهارات، داخل مجلد باسم `preflight`
-   - Claude Code: المجلد `.claude/skills/preflight/` (المطلوب فقط ملف `SKILL.md`)
+   - Claude Code: المجلد `.claude/skills/preflight/` (انسخ المجلد كاملاً: `SKILL.md` مع `scripts/eta.py`)
 4. ابدأ جلسة جديدة. بيرسل الوكيل الملخص قبل كل مهمة تنفيذ.
 
 للحصول على التحديثات استخدم **Sync fork** من صفحة نسختك.
@@ -67,7 +67,7 @@ A skill for AI agents (Hermes, Claude Code, and similar) that sends a short brie
    ```
 3. Copy it into your agent's skills folder:
    - Hermes: `skills/<category>/preflight/`
-   - Claude Code: `.claude/skills/preflight/` (only `SKILL.md` is required)
+   - Claude Code: `.claude/skills/preflight/` (copy the whole folder: `SKILL.md` plus `scripts/eta.py`)
 4. Start a new session. The agent will now send the brief before each execution task.
 
 To get future updates, use **Sync fork** on your fork's page.
