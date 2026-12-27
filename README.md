@@ -1,5 +1,7 @@
 # preflight
 
+🌐 [العربية](README.ar.md) · **English**
+
 A skill for AI agents (Hermes, Claude Code, and similar) that sends a short brief **before** every execution task:
 
 - ⏱️ **Estimated time**, computed from your agent's real past runs (not a guess).
@@ -30,3 +32,13 @@ History is stored in `~/.pre-task-brief/history.jsonl` (override with `PRE_TASK_
 
 ## License
 MIT
+
+---
+
+<div align="center">
+
+**preflight** · Made by **Mohammed Alrubaish**
+
+[X](https://x.com/m_alrubaish) · [LinkedIn](https://www.linkedin.com/in/muhammedalrubaish) · [GitHub](https://github.com/muhammedalrubaish)
+
+</div>
