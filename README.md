@@ -1,4 +1,4 @@
-# pre-task-brief
+# preflight
 
 A skill for AI agents (Hermes, Claude Code, and similar) that sends a short brief **before** every execution task:
 
@@ -8,7 +8,7 @@ A skill for AI agents (Hermes, Claude Code, and similar) that sends a short brie
 - 🔘 **Quick-reply format**: one short question, the recommended choice first, and the last choice is always "Other (type your answer)".
 
 ## Install
-Copy this folder into your agent's skills directory (for Hermes: `skills/<category>/pre-task-brief/`). Claude Code: put `SKILL.md` in `.claude/skills/pre-task-brief/`.
+Copy this folder into your agent's skills directory (for Hermes: `skills/<category>/preflight/`). Claude Code: put `SKILL.md` in `.claude/skills/preflight/`.
 
 ## Time tracker
 ```

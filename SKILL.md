@@ -1,11 +1,11 @@
 ---
-name: pre-task-brief
+name: preflight
 description: Use before any execution task. Shows ETA, model, effort; user can override.
 version: 1.0.0
 license: MIT
 ---
 
-# Pre-Task Brief
+# Preflight
 
 Before starting any real execution task (code, design, research, multi-step work), send the user a short brief, wait up to 60 seconds for an override, then run.
 
