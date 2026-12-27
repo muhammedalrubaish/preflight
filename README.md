@@ -7,8 +7,19 @@ A skill for AI agents (Hermes, Claude Code, and similar) that sends a short brie
 - ✋ **You can override** from chat ("raise the model", "raise the effort", "keep it"). If you don't answer within 60 seconds, the agent continues.
 - 🔘 **Quick-reply format**: one short question, the recommended choice first, and the last choice is always "Other (type your answer)".
 
-## Install
-Copy this folder into your agent's skills directory (for Hermes: `skills/<category>/preflight/`). Claude Code: put `SKILL.md` in `.claude/skills/preflight/`.
+## Get it: Fork and install
+
+1. Open the repo page and press **Fork** (top right), then **Create fork**.
+2. Clone your fork:
+   ```
+   git clone https://github.com/<your-username>/preflight.git
+   ```
+3. Copy it into your agent's skills folder:
+   - Hermes: `skills/<category>/preflight/`
+   - Claude Code: `.claude/skills/preflight/` (only `SKILL.md` is required)
+4. Start a new session. The agent will now send the brief before each execution task.
+
+To get future updates, use **Sync fork** on your fork's page.
 
 ## Time tracker
 ```
