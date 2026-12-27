@@ -92,7 +92,7 @@ MIT
 
 <div align="center">
 
-**preflight** · Made by **Mohammed Alrubaish**
+**preflight** · By **Muhammed Alrubaish**
 
 [X](https://x.com/m_alrubaish) · [LinkedIn](https://www.linkedin.com/in/muhammedalrubaish) · [GitHub](https://github.com/muhammedalrubaish)
 
