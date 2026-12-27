@@ -88,6 +88,6 @@ MIT
 
 **preflight** · By **Muhammed Alrubaish**
 
-[X](https://x.com/m_alrubaish) · [LinkedIn](https://www.linkedin.com/in/muhammedalrubaish) · [GitHub](https://github.com/muhammedalrubaish)
+[X](https://x.com/m_alrubaish) · [TikTok](https://www.tiktok.com/@m_alrubaish) · [LinkedIn](https://www.linkedin.com/in/muhammedalrubaish) · [GitHub](https://github.com/muhammedalrubaish)
 
 </div>
