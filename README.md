@@ -45,12 +45,6 @@ python scripts/eta.py estimate "build-feature"
 
 MIT
 
----
-
-**preflight** · صُنع بواسطة **محمد الربيش**
-
-[X](https://x.com/m_alrubaish) · [لينكدإن](https://www.linkedin.com/in/muhammedalrubaish) · [GitHub](https://github.com/muhammedalrubaish)
-
 </div>
 
 ---
